@@ -10,6 +10,8 @@ You'll train an AI agent to solve the grid game from the talk. Then you'll steer
 
 **Slides:** [`docs/slides.pdf`](docs/slides.pdf). Faded slides marked "hidden" weren't shown in the talk, but they include the warm-up answers.
 
+**Missed the session, or want it written down?** [You are the agent](https://rewardsignalblog.substack.com/p/you-are-the-agent) walks through the talk and the warm-up step by step, with the same code. It's part 1 of 2 on my blog, [The Reward Signal](https://rewardsignalblog.substack.com). Part 2, on the reward-design missions, comes out on 1 January 2027.
+
 ## 1. Get the files
 
 Click the green **Code** button above, then **Download ZIP**, and unzip it. Or:
@@ -87,6 +89,7 @@ Three agents train each time, and the mission only counts if **all three** succe
 
 - [`docs/warmup_and_missions_explained.pdf`](docs/warmup_and_missions_explained.pdf) explains what happens in the warm-up and how to solve every mission, with hints before each answer, plus more to try at home (your own FrozenLake maps, slippery ice, a safer SARSA agent, Taxi). **Spoilers**, so give each mission a proper go first.
 - `python bonus_reveal.py` shows why mission 6 can't be solved, and how one extra piece of memory fixes it.
+- The write-up on The Reward Signal covers the whole session with animations of every run: [part 1, You are the agent](https://rewardsignalblog.substack.com/p/you-are-the-agent) (the idea, Q-learning and the warm-up). Part 2 (the missions) follows on 1 January 2027. **Spoilers** for the warm-up predictions.
 
 ## Common problems
 
